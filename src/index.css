@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   Paleta centralizada Foundly (sempre tema claro)
+   Altere os valores RGB abaixo para ajustar todo o site e painel admin.
+   ========================================================================== */
+:root {
+  color-scheme: light;
+  forced-color-adjust: none;
+
+  --foundly-bg: 251 239 239;          /* #FBEFEF - Fundo principal */
+  --foundly-surface: 255 255 255;     /* #FFFFFF - Cartões e áreas elevadas */
+  --foundly-surface-alt: 247 231 231; /* #F7E7E7 - Superfície suave secundária */
+  --foundly-text: 74 58 53;           /* #4A3A35 - Texto principal (marrom da logo) */
+  --foundly-text-muted: 110 91 85;    /* #6E5B55 - Texto secundário */
+  --foundly-border: 235 217 217;      /* #EBD9D9 - Bordas e divisórias */
+  --foundly-cta: 168 99 106;          /* #A8636A - Botões principais (contraste AA) */
+  --foundly-cta-hover: 143 82 90;     /* #8F525A - Hover dos botões principais */
+  --foundly-accent: 201 139 139;      /* #C98B8B - Detalhes e decoração */
+  --foundly-accent-soft: 245 224 224; /* #F5E0E0 - Realces suaves e badges */
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    font-size: 16px;
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    background-color: rgb(var(--foundly-bg));
+    color: rgb(var(--foundly-text));
+  }
+
+  body {
+    color-scheme: light;
+    forced-color-adjust: none;
+    background-color: rgb(var(--foundly-bg));
+    color: rgb(var(--foundly-text));
+    overflow-x: hidden;
+  }
+
+  img,
+  picture {
+    color-scheme: light;
+    forced-color-adjust: none;
+    filter: none;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    letter-spacing: -0.01em;
+  }
+
+  /* Evita zoom automático no iOS Safari garantindo >= 16px em inputs */
+  input, select, textarea {
+    font-size: 16px;
+    color: rgb(var(--foundly-text));
+  }
+}
+
+@layer utilities {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
